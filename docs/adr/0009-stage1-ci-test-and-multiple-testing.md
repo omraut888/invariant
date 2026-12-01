@@ -321,6 +321,8 @@ test. The decision test is provisionally `hybrid`, pending a valid CI test that 
   at mean(X) = 10. Size is .045 and .015.
 - No upstream issue mentions ParCorrWLS. The fix is not on `master`. The issue is drafted in
   `docs/upstream/tigramite-parcorrwls-location-dependence.md` and has not been filed.
+- Reported upstream on 2026-12-01 as tigramite issue #505:
+  https://github.com/jakobrunge/tigramite/issues/505
 
 ---
 

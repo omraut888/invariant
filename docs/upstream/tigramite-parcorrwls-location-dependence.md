@@ -1,11 +1,6 @@
-# Draft upstream issue: tigramite `ParCorrWLS` p-values depend on the mean of X
-
-Status: **draft, not filed.** Target: https://github.com/jakobrunge/tigramite/issues.
-No existing issue mentions ParCorrWLS (searched 2026-10-16).
+Filed as https://github.com/jakobrunge/tigramite/issues/505
 
 ---
-
-**Title:** ParCorrWLS is not location-invariant: adding a constant to X changes size and power
 
 **Version:** tigramite 5.2.10.1 (also present on `master`, `parcorr_wls.py` line 309), numpy
 2.4.6, scipy 1.17.1, Python 3.11.
@@ -25,7 +20,7 @@ replications, alpha = 0.05, testing X_{t-1} -> Y_t with `run_test`.
 | power (Y_t = .15 X_{t-1} + e) | {} | .998 / .998 | .988 / **.048** |
 | power | {X_{t-2}} | .995 / .995 | .995 / .907 |
 
-Script: `scripts/repro_tigramite_parcorrwls_location.py` (attach inline when filing).
+Script: https://github.com/omraut888/invariant/blob/main/scripts/repro_tigramite_parcorrwls_location.py
 
 **Cause.**
 1. `ParCorrWLS._get_single_residuals(self, array, target_var, standardize=False, ...)`. Its
